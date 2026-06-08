@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+numpy
+opencv-python
+pillow
+ultralytics
+mlflow
+python-multipart

@@ -1,0 +1,10 @@
+train: /root/new_inf_wmlflow/ml_pipeline/data/css-data/train
+val: /root/new_inf_wmlflow/ml_pipeline/data/css-data/val
+test: /root/new_inf_wmlflow/ml_pipeline/data/css-data/test
+nc: 3
+names:
+  - person
+  - helmet
+  - vest
+
+

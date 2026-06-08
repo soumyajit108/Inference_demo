@@ -1,0 +1,7 @@
+mlflow
+evidently
+pandas
+numpy
+opencv-python
+ultralytics
+pyyaml

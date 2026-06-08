@@ -1,0 +1,12 @@
+# Virtual Environments
+soumya-backend/
+soumya-service/
+soumya-pipeline/
+
+# Environment / Identifier Files
+.env
+.env.*
+*.env
+
+# Node Modules
+node_modules/
